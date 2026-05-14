@@ -1,0 +1,7 @@
+vars.tfvars
+
+**/.terraform/*
+
+# .tfstate files
+*.tfstate
+*.tfstate.*
